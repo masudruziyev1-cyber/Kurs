@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T05:50:00+05:00",
+ "updated": "2026-12-17T13:10:00+05:00",
  "source": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
  "channels": {
   "ilova": {
    "USD": {
-    "b": 12165,
-    "s": 12255
+    "b": 12125,
+    "s": 12245
    },
    "EUR": {
     "b": 12500,
@@ -30,8 +30,8 @@
   },
   "kassa": {
    "USD": {
-    "b": 12160,
-    "s": 12260
+    "b": 12120,
+    "s": 12250
    },
    "EUR": {
     "b": 12500,
